@@ -1,0 +1,18 @@
+numpy
+scipy
+pandas
+scikit-learn
+torch
+torchvision
+torchaudio
+torch-geometric
+torch-scatter
+torch-sparse
+torch-cluster
+torch-spline-conv
+ogb
+tqdm
+matplotlib
+
+# Optional, only for homomorphic_encryption CKKS benchmark:
+tenseal
