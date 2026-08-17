@@ -174,3 +174,6 @@ Then see:
 ```text
 homomorphic_encryption/README.md
 ```
+## Datasets
+
+The datasets used in this study are publicly available reference datasets. Dataset sources, loaders, and split settings are provided in [DATASETS.md](DATASETS.md).
